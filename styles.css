@@ -1,0 +1,5 @@
+body { font-family: Arial; margin: 0; padding: 0; }
+header { background: #004aad; padding: 20px; color: white; }
+nav a { margin-right: 15px; color: white; text-decoration: none; }
+section { padding: 20px; }
+footer { background: #eee; text-align: center; padding: 10px; }
